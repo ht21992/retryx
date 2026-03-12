@@ -1,11 +1,11 @@
 import logging
 
-from retryx import retry
+from retryxpy import retry
 
 
 def test_logger_integration(caplog):
     caplog.set_level(logging.WARNING)
-    logger = logging.getLogger("retryx-test")
+    logger = logging.getLogger("retryxpy-test")
 
     state = {"count": 0}
 

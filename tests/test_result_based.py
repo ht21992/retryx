@@ -1,6 +1,6 @@
 import pytest
 
-from retryx import RetryError, retry
+from retryxpy import RetryError, retry
 
 
 def test_result_based_retry_eventually_succeeds():

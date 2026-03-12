@@ -1,6 +1,6 @@
 import pytest
 
-from retryx import retry
+from retryxpy import retry
 
 
 def test_sync_success_after_retries():

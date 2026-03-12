@@ -1,7 +1,7 @@
 import time
 import pytest
 
-from retryx import RetryError, retry
+from retryxpy import RetryError, retry
 
 
 def test_timeout_aware_retry_stops():

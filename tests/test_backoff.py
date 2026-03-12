@@ -1,5 +1,5 @@
-from retryx.config import RetryConfig
-from retryx.utils import compute_delay
+from retryxpy.config import RetryConfig
+from retryxpy.utils import compute_delay
 
 
 def test_fixed_backoff():

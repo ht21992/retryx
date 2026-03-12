@@ -1,4 +1,4 @@
-from retryx import retry
+from retryxpy import retry
 
 
 def test_before_and_after_retry_hooks_called():

@@ -1,4 +1,4 @@
-# retryx
+# retryxpy
 
 Simple sync and async retry decorator for Python.
 
@@ -45,13 +45,13 @@ Simple sync and async retry decorator for Python.
 ## Installation
 
 ```bash
-pip install retryx
+pip install retryxpy
 ```
 
 ### Sync example
 
 ```
-from retryx import retry
+from retryxpy import retry
 
 @retry(max_attempts=5, delay=1, backoff="exponential")
 def fetch_data():
@@ -61,7 +61,7 @@ def fetch_data():
 ### Async example
 
 ```
-from retryx import retry
+from retryxpy import retry
 
 @retry(max_attempts=5, delay=0.5, backoff="linear")
 async def fetch_data():
@@ -114,7 +114,7 @@ python -m build
 ### Fixed backoff
 
 ```
-from retryx import retry
+from retryxpy import retry
 
 @retry(max_attempts=3, delay=1, backoff="fixed")
 def save_data():
@@ -125,7 +125,7 @@ def save_data():
 ### Linear backoff
 
 ```
-from retryx import retry
+from retryxpy import retry
 
 @retry(max_attempts=4, delay=1, backoff="linear")
 def process_job():
@@ -141,7 +141,7 @@ Delays:
 ### Exponential backoff
 
 ```
-from retryx import retry
+from retryxpy import retry
 
 @retry(max_attempts=5, delay=0.5, backoff="exponential")
 def call_service():
@@ -158,7 +158,7 @@ Delays:
 ### Jitter
 
 ```
-from retryx import retry
+from retryxpy import retry
 
 @retry(max_attempts=5, delay=1, jitter=0.5)
 def call_service():
@@ -171,7 +171,7 @@ Adds a random extra delay up to 0.5 seconds.
 ### Result based retry
 
 ```
-from retryx import retry
+from retryxpy import retry
 
 @retry(
     max_attempts=4,
@@ -186,7 +186,7 @@ def get_cached_value():
 
 ```
 import logging
-from retryx import retry
+from retryxpy import retry
 
 logger = logging.getLogger("myapp.retry")
 
@@ -221,7 +221,7 @@ def work():
 ### Timeout-aware retries
 
 ```
-from retryx import retry
+from retryxpy import retry
 
 @retry(
     max_attempts=10,
@@ -238,7 +238,7 @@ def call_service():
 
 ```
 import random
-from retryx import retry
+from retryxpy import retry
 
 
 @retry(max_attempts=5, delay=1, backoff="exponential", jitter=0.5)
@@ -271,7 +271,7 @@ Result: {'city': 'Paris', 'temp': 21}
 
 ```
 import random
-from retryx import retry
+from retryxpy import retry
 
 
 @retry(
@@ -296,7 +296,7 @@ save_order(1001)
 ### Example 3 — Logging retries with hook
 
 ```
-from retryx import retry
+from retryxpy import retry
 
 
 def retry_logger(state):
@@ -334,7 +334,7 @@ Retry 2/3 for unstable_job after 2.00s due to Temporary failure
 ```
 import random
 import asyncio
-from retryx import retry
+from retryxpy import retry
 
 
 @retry(max_attempts=5, delay=0.5, backoff="exponential")
@@ -360,7 +360,7 @@ asyncio.run(main())
 #### Example 5 — Retry file operation
 
 ```
-from retryx import retry
+from retryxpy import retry
 
 
 @retry(max_attempts=3, delay=1)
@@ -378,7 +378,7 @@ read_file()
 
 ```
 import random
-from retryx import retry
+from retryxpy import retry
 
 
 service_ready = False
@@ -406,7 +406,7 @@ print(wait_for_service())
 ```
 import logging
 import random
-from retryx import retry
+from retryxpy import retry
 
 logger = logging.getLogger("weather")
 logging.basicConfig(level=logging.WARNING)
@@ -463,7 +463,7 @@ print("Result:", data)
 
 
 import random
-from retryx import retry
+from retryxpy import retry
 
 
 def retry_monitor(state):
